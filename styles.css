@@ -354,7 +354,7 @@ html.anim .grp-head .g-reg{transition:color .25s ease}
 .varv-disclaimer a:hover{color:#fff;text-decoration:underline}
 body{padding-bottom:34px}
 @media (max-width:560px){body{padding-bottom:52px}}
-/* keep the varv popup clear of the disclaimer strip */
+/* keep the Keep Pivoting popup clear of the disclaimer strip */
 #varv-popup{bottom:44px!important}
 @media (max-width:400px){#varv-popup{bottom:60px!important}}
 
